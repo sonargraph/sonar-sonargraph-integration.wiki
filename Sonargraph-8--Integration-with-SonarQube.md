@@ -1,6 +1,7 @@
 **Note: SonarQube needs to be run on a Java 8 runtime!**
 # Compatibility Matrix
-**Plugin version 2.0**: Compatible with SonargraphBuild 9.1.1 and SonarQube 5.6 - 6.2  
+**Plugin version 2.0.1+: Compatible with SonargraphBuild 9.1.1 and SonarQube 5.6 - 6.2  
+**Plugin version 2.0.0: Compatible with SonargraphBuild 9.1.1 and SonarQube 5.6 - 6.1  
 **Plugin version 1.1**: Compatible with SonargraphBuild 8.8 - 8.9 and SonarQube 5.1 - 5.6, 6.0  
 **Plugin version 1.0**: Compatible with SonargraphBuild 8.8 - 8.9 and SonarQube 5.1 - 5.6  
 
